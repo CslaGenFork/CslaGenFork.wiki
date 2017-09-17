@@ -9,4 +9,4 @@
 
 ### Manual and samples
 - Manual (the closest thing you can get) [CSLAGenWiki](http://cslagen.wiki-site.com/index.php/Main_Page)
-- For codegen samples, [search "The Code Project" for CslaGen](http://www.codeproject.com/info/search.aspx?artkw=CslaGen)
+- For codegen samples, [search "The Code Project" for CslaGen](https://www.codeproject.com/search.aspx?q=CslaGen&x=9&y=14&sbo=kw)
