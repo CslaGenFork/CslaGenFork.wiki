@@ -30,9 +30,10 @@
 * It allows caching of **NameValueList** and **ReadOnly** objects 
 * It implememts cache on the server side **DataPortal_Fetch** so you only hit the database once
 * It supports **object level RBAC** and **property level RBAC** (Role Based Access Control)
-* It imports **Authorization and Business Rules** from DLL and generates the appropriate methods
+* It imports **Authorization** and **Business Rules** from DLL and generates the appropriate methods
 
 ### Flexibility 
+* It generates code with extensibility points
 * It allows for fine tunning of object properties so you don't have to do extensive editing on the generated code
 * It has enough configuration options to make your projects easy to generate, re-generate and maintain
 * It uses project defaults that you can edit to fit your usual needs and save for later re-use
