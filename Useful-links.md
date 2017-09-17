@@ -1,10 +1,12 @@
-- (CSLA.NET forum)[https://github.com/marimerllc/cslaforum/issues?q=is%3Aissue+sort%3Aupdated-desc]
-- (old forum original site)[http://forums.lhotka.net/forums/] - posts from 2006 to 2015
-- (CSLA Forum Archive Index)[http://cslanet.com/old-forum/] - posts from 2006 to 2015
+### Forums
+- [CSLA.NET forum](https://github.com/marimerllc/cslaforum/issues?q=is%3Aissue+sort%3Aupdated-desc)
+- [old forum original site](http://forums.lhotka.net/forums/) - posts from 2006 to 2015
+- [CSLA Forum Archive Index](http://cslanet.com/old-forum/) - posts from 2006 to 2015
 
-- (CSLA.NET site)[http://cslanet.com/]
-- (Rocky Lhotka's CSLA.NET site)[http://www.lhotka.net/]
+### Product sites
+- [CSLA.NET site](http://cslanet.com/)
+- [Rocky Lhotka's CSLA.NET site](http://www.lhotka.net/)
 
-- Manual (the closest thing you can get) (CSLAGenWiki)[http://cslagen.wiki-site.com/index.php/Main_Page]
-- For codegen samples, (search "The Code Project" for CslaGen)[http://www.codeproject.com/info/search.aspx?artkw=CslaGen]
-
+### Manual and samples
+- Manual (the closest thing you can get) [CSLAGenWiki](http://cslagen.wiki-site.com/index.php/Main_Page)
+- For codegen samples, [search "The Code Project" for CslaGen](http://www.codeproject.com/info/search.aspx?artkw=CslaGen)
