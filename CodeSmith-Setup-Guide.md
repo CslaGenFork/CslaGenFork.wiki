@@ -1,4 +1,4 @@
-### CodeSmith Setup Guide
+### How to setup the CodeSmith extension
 
 1) Download the [codesmith_26.zip](http://www.codesmithtools.com/download/codesmith_26.zip) and just put it somewhere like your Desktop.
 2) Open CslaGenFork
