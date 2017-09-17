@@ -10,4 +10,4 @@ A popup window opens...
 5) Select the **codesmith_26.zip** file
 6) Click **Exit** to close the popup
 
-That's it. CslaGenFork unzips codesmith_26.zip for you and copy the relevant files to the proper location.
+That's it. CslaGenFork unzips **codesmith_26.zip** file for you and copy the relevant files to the proper location.
