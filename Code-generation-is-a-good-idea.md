@@ -10,7 +10,7 @@ The value of a code generator isn't so much in getting the job done faster in th
 
 ### What about overwriting code?
 
-That **was** a problem in some languages. Since .NET 2.0 this no longer a problem in C# or VB because Microsoft introduced the **partial class** concept. You know partial classes from Windows Forms: the Visual Studio designer generates a **.Designer** class that you can't touch because VS will regenerate it whenever he wants. All your code must go in the other part of the class. A partial class can be spread across multiple files: 3, 4, I really don't know if there is a limit.
+That **was** a problem in some languages. Since .NET 2.0 this no longer a problem in C# or VB because Microsoft introduced the **partial class** concept. You know partial classes from Windows Forms: the Visual Studio designer generates a **.Designer** class that you can't touch because VS will regenerate it whenever it needs to. All your code must go in the other part of the class. A partial class can be spread across multiple files: 3, 4, I really don't know if there is a limit.
 
 Code generators do just like VS: they generate a partial class with 2 files. One of them is regenerated whenever you tell the code generator to. The other is generated only the first time or rather, isn't generated if it already exists. If you really need to check what the code gen is generating for this file, just rename the file and merge your changes later.
 
