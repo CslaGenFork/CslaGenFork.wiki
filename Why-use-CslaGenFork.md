@@ -1,3 +1,5 @@
+# Why would I use CslaGenFork?
+
 - It's the easiest way to start working with CSLA.NET
 - It has a proper installer that makes it easy for starters
 - It has a very very easy support for installing the free CodeSmith DLL (CodeSmith license compliant)
